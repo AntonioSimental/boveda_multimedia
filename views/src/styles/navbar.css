@@ -1,0 +1,58 @@
+.nav__container {
+    width: 80px;
+    display: flex;
+    height: 100vh;
+}
+
+.navbar {
+    height: 100vh;
+    min-width: 60px;
+    background-color: #222;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    font-size: 20px;
+    padding: 20px 20px;
+    box-sizing: border-box;
+    z-index: 100;
+}
+
+.burger__button {
+    border-radius: 5px;
+    padding: 10px;
+    background: #fff;
+    transition: background .5s, color .5s, transform .5s, box-shadow .5s ease-in-out;
+    text-align: left;
+    font-size: 15px;
+}
+
+.--normal {
+    width: 130%;
+}
+
+.--extended {
+    width: 110%;
+}
+
+.burger__button:hover {
+    background: #333;
+    color: #f5f5f5;
+    transform: scale(1.1);
+    box-shadow: 0 0 1px 1px #fff;
+    cursor: pointer;
+}
+
+.backdrop {
+    position: absolute;
+    z-index: 90;
+    background: #0003;
+    width: 100vw;
+    height: 100vh;
+}
+
+.nav__logo {
+    width: 40px;
+    margin: 5px 0;
+}

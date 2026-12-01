@@ -1,0 +1,98 @@
+.container__img {
+    width: 100%;
+    margin: 10px auto;
+    border-radius: 20px;
+    background: transparent;
+    transition: transform .5s, box-shadow .5s;
+    background-color: #333;
+    overflow: hidden;
+}
+
+.img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+    display: block;
+    border-radius: 0 0 20px 20px;
+    user-select: none;
+}
+
+.text__container {
+    width: 100%;
+    color: #fff;
+    font-size: 15px;
+    text-align: left;
+    background: #111;
+    border-radius: 20px 20px 0 0;
+    padding: 10px;
+    box-sizing: border-box;
+    user-select: none;
+    display: flex;
+}
+
+.container__img:hover {
+    transform: translateY(-5%);
+    cursor: pointer;
+    box-shadow: 0 0 2px 2px #00f;
+}
+
+.overlay__container {
+    left: 80px;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background-color: #333d;
+}
+
+.overlay__image {
+    width: 80%;
+    aspect-ratio: 16/9;
+    object-fit: contain;
+}
+
+.close__overlay {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.add__button {
+    width: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: transform .5s;
+    margin: 10px;
+    background-color: #333;
+    color: #fff;
+    font-size: 80px;
+}
+
+.add__button:hover {
+    transform: scale(1.05);
+}
+
+.delete__button {
+    border-radius: 10px;
+    height: 40px;
+    width: 40px;
+    flex: 1;
+    cursor: pointer;
+    transition: transform .5s, background-color .5s;
+}
+
+.image__name {
+    flex: 5;
+}
+
+.delete__button:hover {
+    transform: scale(1.1);
+    background-color: #b00;
+}

@@ -1,0 +1,28 @@
+{
+  "name": "hidden_drive",
+  "version": "1.0.0",
+  "main": "electron/app.js",
+  "scripts": {
+    "dev": "vite --config renderer/vite.config.js",
+    "start": "electron .",
+    "build": "vite build --config views/vite.config.js && electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^26.6.10",
+    "electron-builder": "^24.x",
+    "react": "^18.x",
+    "vite": "^4.x"
+  },
+  "build": {
+    "appId": "com.hidden.drive",
+    "productName": "Hidden Drive",
+    "win": {
+      "sign": false
+    },
+    "files": [
+      "electron/**/*",
+      "views/dist/**/*",
+      "package.json"
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+.task__container {
+    min-height: 65vh;
+    min-width: 100%;
+    background: #333;
+    box-shadow: 
+    0 4px 10px rgba(0, 0, 0, 0.4),
+    0 1px 2px rgba(255, 255, 255, 0.05) inset;
+    border-radius: 5px;
+    display: flex;
+    overflow-y: auto;
+    flex-direction: column;
+}
+
+.task__title {
+    width: 100%;
+    text-align: center;
+    border-radius: 5px 5px 0 0;
+    padding: 10px;
+    box-sizing: border-box;
+    text-shadow: 0 0 5px #000;
+}
+
+.task__title--green {
+    background: #0f8f2f;
+}
+
+.task__title--yellow {
+    background: #aa0;
+}
+
+.task__title--red {
+    background: #b00;
+}
+
+.button__container {
+    grid-column: 1/4;
+    background-color: #222;
+    width: 100%;
+    min-height: 70px;
+    padding: 5px;
+    display: grid;
+    box-sizing: border-box;
+    box-shadow: 
+    0 4px 10px rgba(0, 0, 0, 0.4),
+    0 1px 2px rgba(255, 255, 255, 0.05) inset;
+    border-radius: 5px 5px 0 0;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+}
+
+.title__home {
+    grid-column: 1/3;
+    padding: 10px;
+}
+
+.button__add {
+    padding: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #f5f5f5;
+    transition: transform .5s, background .5s, color .5s;
+    margin: 5px;
+    grid-column: 4;
+}
+
+.button__add:hover, .cancel__button:hover, .input__submit:hover {
+    transform: scale(1.05);
+    background: #0a5;
+    color: #f5f5f5;
+    cursor: pointer;
+}
+
+.input__submit {
+    background: #0b3;
+    color: #fff;
+    transition: transform .5s, background .5s, color .5s;
+}
+
+.add-interface__container {
+    position: absolute;
+    top: 100px;
+    right: 0;
+    left: 80px;
+    bottom: 0;
+    background-color: #0008;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.add__card {
+    min-width: 500px;
+    min-height: 300px;
+    background: #111;
+    box-shadow: 0 0 0 1px #ddd;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.add__form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.add__title {
+    font-size: 20px;
+}
+
+.input__form {
+    padding: 20px;
+    resize: none;
+    outline: none;
+    border-radius: 5px;
+}
+
+.Elige {
+    background: #00a;
+    color: #fff;
+}
+
+.Baja {
+    background: #0b0;
+    color: #fff;
+}
+
+.Media {
+    background: #bb0;
+    color: #fff;
+}
+
+.Alta {
+    background: #b00;
+    color: #fff;
+}
+
+.add__info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.cancel__button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #b00;
+    color: #fff;
+    cursor: pointer;
+    transition: transform .5s, background .5s, color .5s;
+}
+
+.tasks__container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.tasks__container::-webkit-scrollbar {
+    display: none;
+}
+
+.task__card {
+    width: 100%;
+    background-color: #070;
+    box-shadow: 
+    0 4px 10px rgba(0, 0, 0, 0.4),
+    0 1px 2px rgba(255, 255, 255, 0.05) inset;
+    padding: 10px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.task__container--yellow {
+    background-color: #770;
+}
+
+.task__container--red {
+    background-color: #700;
+}

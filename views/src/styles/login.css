@@ -1,0 +1,76 @@
+.login__container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.login__top {
+    height: 100px;
+    width: 100vw;
+    background-color: #444;
+    position: absolute;
+    top: 0;
+}
+
+.login__card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    background-color: #555;
+    border-radius: 10px;
+    box-sizing: border-box;
+    gap: 10px;
+    box-shadow: 2px 2px 2px 2px #000;
+}
+
+.login__logo {
+    width: 100px;
+    margin: auto;
+}
+
+.login__input {
+    background-color: #ddd;
+    cursor: text;
+}
+
+.login__input::placeholder {
+    color: #333;
+}
+
+.login__input:focus, .login__submit:focus {
+    outline: none;
+}
+
+.login__submit {
+    background-color: #222;
+    color: #f5f5f5;
+    cursor: pointer;
+}
+
+.login__submit, .login__input {
+    padding: 5px;
+    border-radius: 5px;
+    transition: transform .5s, background .5s, box-shadow .5s ease-in-out;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.login__submit:hover {
+    transform: translateY(-2px);
+    background: #333;
+    box-shadow: 0 0 1px 1px #aaa;
+}
+
+.login__error {
+    color: red;
+    width: 100%;
+    background-color: #f5f5f5;
+    padding: 5px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    text-align: center;
+}

@@ -1,0 +1,7 @@
+.container__app {
+  display: flex;
+}
+
+.container__info {
+  width: 100%;
+}
